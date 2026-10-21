@@ -40,7 +40,7 @@
 You can download the latest version of **SUNNY+** directly from this repository!
 
 1. Go to the [**Releases Page**](https://github.com/gueylo/MOBILE-SUNNY-/releases).
-2. Find the latest version (e.g., `v1.0.0`).
+2. Find the latest version
 3. Under **Assets**, download the `.apk` file (for Android).
 4. Open the downloaded `.apk` file on your device to install. 
 *(Note: You may need to enable "Install from Unknown Sources" in your Android settings to install apps outside the Play Store).*
